@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freelance Web Developer | Contemporary Web Design</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Lora for elegant headings, Inter for clean body text -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Lora', 'serif'],
+                    },
+                    colors: {
+                        sage: {
+                            50: '#f4f6f4',
+                            100: '#e5e9e5',
+                            200: '#cbd4cc',
+                            300: '#a7b6a9',
+                            400: '#839686', 
+                            500: '#657a68',
+                            600: '#4f6151',
+                            700: '#404f42',
+                            800: '#354137',
+                            900: '#2c362e',
+                        },
+                        neutral: {
+                            50: '#FAF9F6',
+                            100: '#F2F0EA',
+                            200: '#E6E4DD',
+                            700: '#5C5B57',
+                            800: '#3D3C38',
+                            900: '#2B2A27',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-neutral-50 text-neutral-800 antialiased selection:bg-sage-200 selection:text-neutral-900">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-neutral-50/80 backdrop-blur-md border-b border-neutral-200/50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-24">
+                <div class="flex-shrink-0 flex items-center gap-3 cursor-pointer">
+                    <div class="w-10 h-10 bg-sage-500 rounded-full flex items-center justify-center font-serif italic text-white text-xl shadow-sm">
+                        w.
+                    </div>
+                    <span class="font-serif font-medium text-xl text-neutral-900 tracking-tight">web by you.</span>
+                </div>
+                <div class="hidden md:flex space-x-10 items-center">
+                    <a href="#services" class="text-neutral-700 hover:text-sage-600 font-medium transition text-sm tracking-wide">Services</a>
+                    <a href="#portfolio" class="text-neutral-700 hover:text-sage-600 font-medium transition text-sm tracking-wide">Work</a>
+                    <a href="#pricing" class="text-neutral-700 hover:text-sage-600 font-medium transition text-sm tracking-wide">Pricing</a>
+                    <a href="#contact" class="bg-sage-600 text-white px-7 py-2.5 rounded-full font-medium hover:bg-sage-700 transition shadow-sm text-sm tracking-wide">Let's Talk</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative pt-40 pb-24 lg:pt-56 lg:pb-32 overflow-hidden flex flex-col items-center justify-center min-h-[90vh]">
+        <div class="absolute top-20 right-[-10%] w-[600px] h-[600px] bg-sage-100 rounded-full blur-3xl opacity-50 pointer-events-none -z-10"></div>
+        <div class="absolute bottom-10 left-[-10%] w-[400px] h-[400px] bg-neutral-200 rounded-full blur-3xl opacity-50 pointer-events-none -z-10"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center animate-fade-in">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-neutral-200 text-xs font-medium text-neutral-700 mb-8 shadow-sm tracking-wide uppercase">
+                <span class="relative flex h-2 w-2">
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-sage-400 opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-2 w-2 bg-sage-500"></span>
+                </span>
+                Accepting new clients
+            </div>
+            
+            <h1 class="font-serif text-5xl md:text-7xl font-medium text-neutral-900 tracking-tight mb-6 leading-[1.1]">
+                Beautiful websites.<br>
+                <span class="italic text-sage-600">Thoughtfully crafted.</span>
+            </h1>
+            
+            <p class="mt-6 text-lg text-neutral-700 max-w-2xl mx-auto mb-12 font-light leading-relaxed">
+                I build fast, responsive, and beautifully functional websites that elevate small businesses—without the expensive agency overhead.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center gap-5">
+                <a href="#pricing" class="bg-sage-600 text-white px-8 py-3.5 rounded-full font-medium hover:bg-sage-700 transition shadow-md hover:shadow-lg transform hover:-translate-y-0.5">View Packages</a>
+                <a href="#portfolio" class="bg-white text-neutral-800 px-8 py-3.5 rounded-full font-medium hover:bg-neutral-100 border border-neutral-200 transition shadow-sm transform hover:-translate-y-0.5">Explore My Work</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 bg-white border-y border-neutral-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20">
+                <h2 class="font-serif text-3xl md:text-4xl text-neutral-900 mb-4">Why work with me?</h2>
+                <div class="w-16 h-0.5 bg-sage-300 mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <div class="p-8 rounded-3xl bg-neutral-50 hover:bg-sage-50 transition duration-300 group border border-transparent hover:border-sage-100">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-sage-600 text-xl mb-6 shadow-sm group-hover:scale-110 transition duration-300">
+                        <i class="fa-solid fa-pen-nib"></i>
+                    </div>
+                    <h3 class="font-serif text-xl text-neutral-900 mb-3">Custom Design</h3>
+                    <p class="text-neutral-600 text-sm leading-relaxed font-light">No generic templates. I design with intent, ensuring your digital presence perfectly reflects your unique brand identity and speaks to your audience.</p>
+                </div>
+
+                <div class="p-8 rounded-3xl bg-neutral-50 hover:bg-sage-50 transition duration-300 group border border-transparent hover:border-sage-100">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-sage-600 text-xl mb-6 shadow-sm group-hover:scale-110 transition duration-300">
+                        <i class="fa-solid fa-mobile-screen"></i>
+                    </div>
+                    <h3 class="font-serif text-xl text-neutral-900 mb-3">Flawless Responsive</h3>
+                    <p class="text-neutral-600 text-sm leading-relaxed font-light">Your website will look and function beautifully on every device. I prioritize mobile layouts because that is where most of your customers are.</p>
+                </div>
+
+                <div class="p-8 rounded-3xl bg-neutral-50 hover:bg-sage-50 transition duration-300 group border border-transparent hover:border-sage-100">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center text-sage-600 text-xl mb-6 shadow-sm group-hover:scale-110 transition duration-300">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h3 class="font-serif text-xl text-neutral-900 mb-3">SEO Optimized</h3>
+                    <p class="text-neutral-600 text-sm leading-relaxed font-light">Built with clean, semantic code that Google loves. I ensure your site loads instantly and is structured to help you rank in local search results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-24 bg-neutral-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-3xl md:text-4xl text-neutral-900 mb-4">Investment</h2>
+                <p class="text-neutral-600 max-w-2xl mx-auto font-light">Transparent, flat-rate pricing for businesses of all sizes.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto items-center">
+                <!-- Tier 1 -->
+                <div class="bg-white p-10 rounded-3xl border border-neutral-200 shadow-sm flex flex-col">
+                    <h3 class="font-serif text-2xl text-neutral-900 mb-2">The Starter</h3>
+                    <p class="text-neutral-500 text-sm mb-8 font-light">Perfect for small businesses needing a beautiful single-page presence.</p>
+                    <div class="text-4xl font-medium text-neutral-900 mb-8">$850 <span class="text-base font-normal text-neutral-500">AUD</span></div>
+                    <ul class="space-y-4 text-sm text-neutral-700 mb-10 flex-grow font-light">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-sage-500 mr-3 text-xs"></i> Single-Page Landing Site</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-sage-500 mr-3 text-xs"></i> Mobile Responsive</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-sage-500 mr-3 text-xs"></i> Functional Contact Form</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-sage-500 mr-3 text-xs"></i> Basic SEO Setup</li>
+                    </ul>
+                    <a href="#contact" class="w-full block text-center bg-neutral-100 hover:bg-neutral-200 text-neutral-900 py-3 rounded-full font-medium transition text-sm">Enquire Now</a>
+                </div>
+
+                <!-- Tier 2 (Highlighted) -->
+                <div class="bg-sage-600 p-10 rounded-3xl border border-sage-500 shadow-xl flex flex-col relative transform md:-translate-y-4">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-white text-sage-700 px-4 py-1 rounded-full text-xs font-semibold tracking-widest uppercase shadow-sm">Popular</div>
+                    <h3 class="font-serif text-2xl text-white mb-2">The Professional</h3>
+                    <p class="text-sage-100 text-sm mb-8 font-light">A complete multi-page website to tell your brand's full story.</p>
+                    <div class="text-4xl font-medium text-white mb-8">$1,800 <span class="text-base font-normal text-sage-200">AUD</span></div>
+                    <ul class="space-y-4 text-sm text-sage-50 mb-10 flex-grow font-light">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-white mr-3 text-xs"></i> Up to 5 Custom Pages</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-white mr-3 text-xs"></i> Premium Design System</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-white mr-3 text-xs"></i> Easy Content Updates (CMS)</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-white mr-3 text-xs"></i> Advanced On-Page SEO</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-white mr-3 text-xs"></i> Google Analytics Setup</li>
+                    </ul>
+                    <a href="#contact" class="w-full block text-center bg-white hover:bg-neutral-50 text-sage-700 py-3 rounded-full font-medium transition text-sm shadow-sm">Enquire Now</a>
+                </div>
+
+                <!-- Tier 3 -->
+                <div class="bg-white p-10 rounded-3xl border border-neutral-200 shadow-sm flex flex-col">
+                    <h3 class="font-serif text-2xl text-neutral-900 mb-2">E-Commerce</h3>
+                    <p class="text-neutral-500 text-sm mb-8 font-light">Everything you need to sell products online beautifully.</p>
+                    <div class="text-4xl font-medium text-neutral-900 mb-8">Custom</div>
+                    <ul class="space-y-4 text-sm text-neutral-700 mb-10 flex-grow font-light">
+                        <li class="flex items-center"><i class="fa-solid fa-check text-sage-500 mr-3 text-xs"></i> Shopify / Custom Store</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-sage-500 mr-3 text-xs"></i> Secure Payment Gateway</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-sage-500 mr-3 text-xs"></i> Product Uploads</li>
+                        <li class="flex items-center"><i class="fa-solid fa-check text-sage-500 mr-3 text-xs"></i> Post-launch Training</li>
+                    </ul>
+                    <a href="#contact" class="w-full block text-center bg-neutral-100 hover:bg-neutral-200 text-neutral-900 py-3 rounded-full font-medium transition text-sm">Request Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Netlify-Powered Contact Form -->
+    <section id="contact" class="py-24 bg-white">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-neutral-50 border border-neutral-200 rounded-3xl p-10 md:p-14 text-center">
+                
+                <h2 class="font-serif text-3xl md:text-4xl text-neutral-900 mb-4">Start a conversation.</h2>
+                <p class="text-neutral-600 text-sm md:text-base mb-10 font-light">Tell me a bit about your business and what you're looking to achieve. I'll get back to you within 24 hours.</p>
+                
+                <!-- Netlify Form Integration: Name attribute and data-netlify="true" make it fully functional automatically -->
+                <form name="contact" method="POST" data-netlify="true" class="space-y-5 text-left">
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                        <div>
+                            <label for="name" class="block text-xs font-medium text-neutral-600 mb-1 ml-1 uppercase tracking-wider">Name</label>
+                            <input type="text" id="name" name="name" required placeholder="Jane Doe" 
+                                class="w-full bg-white border border-neutral-300 text-neutral-800 placeholder-neutral-400 px-4 py-3 rounded-xl focus:outline-none focus:ring-2 focus:ring-sage-400 focus:border-transparent transition font-light">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-xs font-medium text-neutral-600 mb-1 ml-1 uppercase tracking-wider">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="jane@example.com" 
+                                class="w-full bg-white border border-neutral-300 text-neutral-800 placeholder-neutral-400 px-4 py-3 rounded-xl focus:outline-none focus:ring-2 focus:ring-sage-400 focus:border-transparent transition font-light">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label for="message" class="block text-xs font-medium text-neutral-600 mb-1 ml-1 uppercase tracking-wider">Project Details</label>
+                        <textarea id="message" name="message" required placeholder="Tell me about your vision..." rows="4" 
+                            class="w-full bg-white border border-neutral-300 text-neutral-800 placeholder-neutral-400 px-4 py-3 rounded-xl focus:outline-none focus:ring-2 focus:ring-sage-400 focus:border-transparent transition font-light resize-none"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="w-full bg-sage-600 text-white font-medium py-3.5 rounded-xl hover:bg-sage-700 transition shadow-sm mt-2">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-sage-900 text-sage-100 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+            
+            <div class="flex items-center gap-3">
+                <div class="w-8 h-8 bg-sage-700 rounded-full flex items-center justify-center font-serif italic text-white text-sm">
+                    w.
+                </div>
+                <span class="font-serif text-white tracking-wide">web by you.</span>
+            </div>
+            
+            <div class="flex space-x-8">
+                <a href="#" class="text-sage-300 hover:text-white transition text-lg"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="text-sage-300 hover:text-white transition text-lg"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#" class="text-sage-300 hover:text-white transition text-lg"><i class="fa-regular fa-envelope"></i></a>
+            </div>
+            
+            <div class="text-sage-400 text-sm font-light">
+                &copy; 2026 Your Name. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
