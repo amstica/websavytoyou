@@ -210,9 +210,12 @@
                 <h2 class="font-serif text-3xl md:text-4xl text-neutral-900 mb-4">Start a conversation.</h2>
                 <p class="text-neutral-600 text-sm md:text-base mb-10 font-light">Tell me a bit about your business and what you're looking to achieve. I'll get back to you within 24 hours.</p>
                 
-                <!-- Netlify Form Integration: Name attribute and data-netlify="true" make it fully functional automatically -->
-                <form name="contact" method="POST" data-netlify="true" class="space-y-5 text-left">
+                <!-- Netlify Form: Using name="contact" and netlify attributes -->
+                <form name="contact" method="POST" netlify class="space-y-5 text-left">
                     
+                    <!-- REQUIRED hidden input for Netlify bot detection and routing -->
+                    <input type="hidden" name="form-name" value="contact">
+
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                         <div>
                             <label for="name" class="block text-xs font-medium text-neutral-600 mb-1 ml-1 uppercase tracking-wider">Name</label>
